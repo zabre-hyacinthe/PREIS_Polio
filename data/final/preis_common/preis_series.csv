@@ -1,4 +1,4 @@
 module,source,report_id,report_date,geo_level,geo_name,geo_code,indicator,value,value_type,signal_level,provisional,source_url,extracted_at
-polio,GPEI / Polio This Week,issue_20261202,2026-12-02,country,Democratic Republic of the Congo,COD,cvdpv2_cases_and_env,3,incident,high,FALSE,https://polioeradication.org/about-polio/polio-this-week/,2026-12-10T05:05:38Z
-polio,GPEI / Polio This Week,issue_20261202,2026-12-02,country,Kenya,KEN,cvdpv2_env_samples,2,incident,moderate,FALSE,https://polioeradication.org/about-polio/polio-this-week/,2026-12-10T05:05:38Z
-polio,GPEI / Polio This Week,issue_20261202,2026-12-02,country,Madagascar,MDG,cvdpv1_cases,2,incident,high,FALSE,https://polioeradication.org/about-polio/polio-this-week/,2026-12-10T05:05:38Z
+polio,GPEI / Polio This Week,issue_20261202,2026-12-02,country,Democratic Republic of the Congo,COD,cvdpv2_cases_and_env,3,incident,high,FALSE,https://polioeradication.org/about-polio/polio-this-week/,2026-12-11T05:06:23Z
+polio,GPEI / Polio This Week,issue_20261202,2026-12-02,country,Kenya,KEN,cvdpv2_env_samples,2,incident,moderate,FALSE,https://polioeradication.org/about-polio/polio-this-week/,2026-12-11T05:06:23Z
+polio,GPEI / Polio This Week,issue_20261202,2026-12-02,country,Madagascar,MDG,cvdpv1_cases,2,incident,high,FALSE,https://polioeradication.org/about-polio/polio-this-week/,2026-12-11T05:06:23Z
