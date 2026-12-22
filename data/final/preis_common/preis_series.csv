@@ -1,4 +1,4 @@
 module,source,report_id,report_date,geo_level,geo_name,geo_code,indicator,value,value_type,signal_level,provisional,source_url,extracted_at
-polio,GPEI / Polio This Week,issue_20261215,2026-12-15,country,Chad,TCD,cvdpv2_cases,1,incident,high,FALSE,https://polioeradication.org/about-polio/polio-this-week/,2026-12-21T05:20:49Z
-polio,GPEI / Polio This Week,issue_20261215,2026-12-15,country,Democratic Republic of the Congo,COD,cvdpv2_cases,5,incident,high,FALSE,https://polioeradication.org/about-polio/polio-this-week/,2026-12-21T05:20:49Z
-polio,GPEI / Polio This Week,issue_20261215,2026-12-15,country,Somalia,SOM,cvdpv2_env_samples,2,incident,moderate,FALSE,https://polioeradication.org/about-polio/polio-this-week/,2026-12-21T05:20:49Z
+polio,GPEI / Polio This Week,issue_20261215,2026-12-15,country,Chad,TCD,cvdpv2_cases,1,incident,high,FALSE,https://polioeradication.org/about-polio/polio-this-week/,2026-12-22T05:04:57Z
+polio,GPEI / Polio This Week,issue_20261215,2026-12-15,country,Democratic Republic of the Congo,COD,cvdpv2_cases,5,incident,high,FALSE,https://polioeradication.org/about-polio/polio-this-week/,2026-12-22T05:04:57Z
+polio,GPEI / Polio This Week,issue_20261215,2026-12-15,country,Somalia,SOM,cvdpv2_env_samples,2,incident,moderate,FALSE,https://polioeradication.org/about-polio/polio-this-week/,2026-12-22T05:04:57Z
