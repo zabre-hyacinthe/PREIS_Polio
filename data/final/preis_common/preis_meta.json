@@ -2,37 +2,52 @@
   "module": "polio",
   "module_label": "Polio — Afrique (cVDPV & WPV)",
   "source": "GPEI / Polio This Week",
-  "last_report_id": "issue_20261215",
-  "last_report_date": "2026-12-15",
-  "last_extracted_at": "2026-12-23T05:04:54Z",
+  "last_report_id": "issue_20261222",
+  "last_report_date": "2026-12-22",
+  "last_extracted_at": "2026-12-24T05:05:08Z",
   "system_status": "alert",
-  "n_series_rows": 3,
-  "n_countries": 3,
-  "n_signals": 3,
+  "n_series_rows": 6,
+  "n_countries": 5,
+  "n_signals": 6,
   "signals_by_level": {
     "critical": 0,
-    "high": 2,
-    "moderate": 1,
+    "high": 4,
+    "moderate": 2,
     "info": 0
   },
   "virus_summary": {
-    "cVDPV2": {
-      "n_events": 8,
-      "n_cases": 6,
-      "n_env_samples": 2,
+    "cVDPV1": {
+      "n_events": 1,
+      "n_cases": 1,
+      "n_env_samples": 0,
       "n_rows_to_verify": 0,
-      "n_countries": 3
+      "n_countries": 1
+    },
+    "cVDPV2": {
+      "n_events": 20,
+      "n_cases": 14,
+      "n_env_samples": 6,
+      "n_rows_to_verify": 0,
+      "n_countries": 4
+    },
+    "cVDPV3": {
+      "n_events": 2,
+      "n_cases": 2,
+      "n_env_samples": 0,
+      "n_rows_to_verify": 0,
+      "n_countries": 1
     }
   },
   "countries_alert": [
-    "Chad",
-    "Democratic Republic of the Congo"
+    "Democratic Republic of the Congo",
+    "Nigeria",
+    "South Sudan"
   ],
   "source_url": "https://polioeradication.org/about-polio/polio-this-week/",
   "geographic_scope": {
     "region": "Africa",
     "geo_level": "country",
-    "n_countries": 3,
+    "n_countries": 5,
     "rcc_covered": ["Northern", "Southern", "Eastern", "Western", "Central"]
   },
   "methodology_notes": {
