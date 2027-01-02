@@ -1,4 +1,4 @@
 module,source,report_id,report_date,geo_level,geo_name,geo_code,indicator,value,value_type,signal_level,provisional,source_url,extracted_at
-polio,GPEI / Polio This Week,issue_20261228,2026-12-28,country,Chad,TCD,cvdpv2_cases_and_env,3,incident,high,FALSE,https://polioeradication.org/about-polio/polio-this-week/,2027-01-01T05:05:09Z
-polio,GPEI / Polio This Week,issue_20261228,2026-12-28,country,Democratic Republic of the Congo,COD,cvdpv2_cases,16,incident,high,FALSE,https://polioeradication.org/about-polio/polio-this-week/,2027-01-01T05:05:09Z
-polio,GPEI / Polio This Week,issue_20261228,2026-12-28,country,Mali,MLI,cvdpv2_cases,1,incident,high,FALSE,https://polioeradication.org/about-polio/polio-this-week/,2027-01-01T05:05:09Z
+polio,GPEI / Polio This Week,issue_20261228,2026-12-28,country,Chad,TCD,cvdpv2_cases_and_env,3,incident,high,FALSE,https://polioeradication.org/about-polio/polio-this-week/,2027-01-02T05:04:18Z
+polio,GPEI / Polio This Week,issue_20261228,2026-12-28,country,Democratic Republic of the Congo,COD,cvdpv2_cases,16,incident,high,FALSE,https://polioeradication.org/about-polio/polio-this-week/,2027-01-02T05:04:18Z
+polio,GPEI / Polio This Week,issue_20261228,2026-12-28,country,Mali,MLI,cvdpv2_cases,1,incident,high,FALSE,https://polioeradication.org/about-polio/polio-this-week/,2027-01-02T05:04:18Z
